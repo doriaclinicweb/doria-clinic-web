@@ -11,10 +11,12 @@ hero_imagenes:
     alt: Interior de la clínica
   - src: /img/3-10.jpg
     alt: Odontopediatra explicando el tratamiento a un niño
-  - src: /img/13-DORIA-SAH_7959 (1).jpg
+  - src: /img/1-DORIA-SAH_2756 (1).jpg
     alt: Sala de espera de la clinica
   - src: /img/55-DORIA-SAH_8243.jpg
     alt: Doctor haciendo tratamiento
+  - src: /img/12-DORIA-SAH_2776.jpg
+    alt: Sala de espera con juguetes de niños dentista
 cta_texto: Pedir cita por WhatsApp
 intro_frase: Cuidamos personas, no solo sonrisas.
 intro_parrafos:
@@ -30,16 +32,18 @@ instalaciones_imagenes:
     alt: Odontopediatra explicando el tratamiento a un niño
   - src: /img/4-9.jpg
     alt: Interior de la clínica
-  - src: /img/1-10.jpg
+  - src: /img/6-DORIA-SAH_2762.jpg
     alt: Zona de espera
-  - src: /img/instalaciones/01-recepcion-mostrador.jpg
+  - src: /img/7-DORIA-SAH_2764.jpg
     alt: Recepción de Doria Clinic, con mostrador de madera y el logo en la pared
-  - src: /img/instalaciones/02-recepcion-espera.jpg
-    alt: Entrada y zona de espera junto a la recepción
   - src: /img/instalaciones/03-pasillo-banco.jpg
     alt: Pasillo con banco tapizado y cojines verdes
   - src: /img/instalaciones/04-rincon-lectura.jpg
     alt: Rincón de lectura con estanterías de madera
+  - src: /img/instalaciones/11-equipo-rayos.jpg
+    alt: Sillón dental y equipo de radiografía
+  - src: /img/12-DORIA-SAH_2776.jpg
+    alt: Sala de espera zona de juegos niños y agua para pacientes
   - src: /img/instalaciones/05-sala-espera-paciente.jpg
     alt: Paciente leyendo en la zona de espera
   - src: /img/instalaciones/06-pasillo-sala.jpg
@@ -52,8 +56,6 @@ instalaciones_imagenes:
     alt: Box de tratamiento con sillón y pantalla
   - src: /img/instalaciones/10-box-encimera.jpg
     alt: Encimera de un box de tratamiento con instrumental
-  - src: /img/instalaciones/11-equipo-rayos.jpg
-    alt: Sillón dental y equipo de radiografía
   - src: /img/instalaciones/12-sala-radiografias.jpg
     alt: Sala de radiografías con equipo panorámico
   - src: /img/instalaciones/13-revision-radiografia.jpg
@@ -74,6 +76,8 @@ instalaciones_imagenes:
     alt: Zona de juegos niños clinica
   - src: /img/5-DORIA-SAH_7928 (1).jpg
     alt: Puerta raton perez clinica
+  - src: /img/37-DORIA-SAH_2927.jpg
+    alt: Juegos de niños en consulta
 seo:
   titulo_seo: Clínica dental en el Eixample de Barcelona | Doria Clinic
   meta_descripcion: Clínica dental en C. Villarroel, Barcelona. Salud bucodental integral, estética dental y atención al deportista. Tu sonrisa tiene una cita pendiente.
